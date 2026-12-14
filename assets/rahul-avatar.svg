@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Rahul, AI interviewer">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9F3EE"/>
+      <stop offset="1" stop-color="#C6DED4"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#275B52"/>
+      <stop offset="1" stop-color="#173E39"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="48" fill="url(#background)"/>
+  <path d="M17 96c2-17 13-27 31-27s29 10 31 27H17Z" fill="url(#jacket)"/>
+  <path d="m38 70 10 13 10-13-4-7H42l-4 7Z" fill="#F5C6A7"/>
+  <path d="M29 43c0-17 8-27 20-27 13 0 20 10 19 27l-3 15c-2 10-9 16-16 16s-14-6-16-16l-4-15Z" fill="#D99D79"/>
+  <path d="M28 43c-2-17 5-30 20-31 13-1 22 8 22 23 0 4-1 8-2 11l-4-12c-8 1-17-2-23-8-2 6-7 11-13 13Z" fill="#263A37"/>
+  <path d="M37 45c2-2 5-2 7 0" fill="none" stroke="#48352F" stroke-linecap="round" stroke-width="2"/>
+  <path d="M53 45c2-2 5-2 7 0" fill="none" stroke="#48352F" stroke-linecap="round" stroke-width="2"/>
+  <ellipse cx="41" cy="50" rx="1.8" ry="2.2" fill="#263A37"/>
+  <ellipse cx="57" cy="50" rx="1.8" ry="2.2" fill="#263A37"/>
+  <path d="M48 51c-1 4-2 7-1 8 1 1 3 1 4 0" fill="none" stroke="#B7775E" stroke-linecap="round" stroke-width="1.6"/>
+  <path d="M42 64c4 3 9 3 13 0" fill="none" stroke="#8E4F47" stroke-linecap="round" stroke-width="2"/>
+  <path d="m38 71 10 13-9 12H23c1-11 5-19 15-25Z" fill="#FFFFFF"/>
+  <path d="m58 71-10 13 9 12h16c-1-11-5-19-15-25Z" fill="#FFFFFF"/>
+  <path d="m48 84 5 7-5 5-5-5 5-7Z" fill="#0F5C50"/>
+</svg>
