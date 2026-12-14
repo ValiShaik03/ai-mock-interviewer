@@ -2,6 +2,10 @@
 
 Practice for a job interview with three questions tailored to your target role and résumé. Type your answers or speak with Rahul, an AI video avatar, then use the scorecard to see where your answers could improve.
 
+**[Try AI Interviewer live](https://resume-mock-interviewer.streamlit.app/)**  
+
+Select **Try Demo** to practice without creating an account.
+
 ## How it works
 
 1. Open the app and choose **Try Demo** or sign in.
